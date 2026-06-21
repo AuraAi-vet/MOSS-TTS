@@ -28,7 +28,7 @@ dependencies = [
     "pillow==12.2.0",
     "tqdm==4.67.3",
     "safetensors==0.7.0",
-    "transformers==4.57.1",
+    "transformers==5.0.0rc3",
     "diffusers==0.37.1",
     "ftfy==6.3.1",
     "regex==2026.4.4",
