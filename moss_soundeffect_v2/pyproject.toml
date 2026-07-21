@@ -25,7 +25,7 @@ classifiers = [
 dependencies = [
     "numpy==1.26.4",
     "einops==0.8.2",
-    "pillow==12.2.0",
+    "pillow==12.3.0",
     "tqdm==4.67.3",
     "safetensors==0.7.0",
     "transformers==4.57.1",
